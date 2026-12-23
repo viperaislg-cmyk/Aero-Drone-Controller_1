@@ -34,7 +34,7 @@ jobs:
       - name: Add Android platform
         run: npx cap add android
 
-      - name: Enable local ESP32 WebSocket traffic
+      - name: Allow local ESP32 WebSocket traffic
         run: |
           python3 - <<'PYCODE'
           from pathlib import Path
